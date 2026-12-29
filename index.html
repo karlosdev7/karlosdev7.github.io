@@ -73,7 +73,11 @@ button,[role="button"],a.btn{min-height:44px}
 
 /* PROJECTS */
 .project-status{color:var(--purple);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.project-card{position:relative;cursor:pointer}
 .project-link{margin-top:auto}
+.project-card .project-link::after{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+.project-card:focus-within{outline:2px solid var(--cyan);outline-offset:3px}
+.project-card:active{transform:scale(.99)}
 
 /* FORMATION */
 .form-list{display:grid;gap:12px}
@@ -368,15 +372,15 @@ footer a{color:var(--cyan);text-decoration:none}
       <p>Sistemas e painéis que construí para resolver problemas reais. Projetos restritos ou em construção aparecem identificados.</p>
     </div>
     <div class="svc-grid">
-      <article class="svc reveal"><h3>Saúde Jacarezinho</h3><p>Remédio, PAP 24h, postos, fila e canais oficiais de saúde em uma página simples para celular.</p><span class="project-status">Público</span><a class="project-link" href="https://saudejacarezinho.vercel.app" target="_blank" rel="noopener">Abrir projeto →</a></article>
-      <article class="svc reveal"><h3>Rolê Norte Pioneiro</h3><p>Agenda, utilidades e previsão para planejar o fim de semana em Jacarezinho e região.</p><span class="project-status">Público</span><a class="project-link" href="https://rolenortepioneiro.vercel.app" target="_blank" rel="noopener">Abrir projeto →</a></article>
-      <article class="svc reveal"><h3>Ateliê de Portfólios</h3><p>Ferramenta para montar um portfólio profissional organizado em PDF.</p><span class="project-status">Público</span><a class="project-link" href="https://ateliedeportfolios.vercel.app" target="_blank" rel="noopener">Abrir projeto →</a></article>
-      <article class="svc reveal"><h3>Vem Trampar</h3><p>Aplicativo de trabalhos pontuais por turno em Jacarezinho. O link abre a tela de login da demonstração privada; não é um produto público aberto.</p><span class="project-status">Acesso restrito</span><a class="project-link" href="https://vemtrampar.vercel.app" target="_blank" rel="noopener">Abrir entrada →</a></article>
-      <article class="svc reveal"><h3>Calculita</h3><p>Projeto digital de acesso restrito, disponível somente para pessoas autorizadas.</p><span class="project-status">Acesso restrito</span><a class="project-link" href="https://calculita.vercel.app" target="_blank" rel="noopener">Abrir entrada →</a></article>
-      <article class="svc reveal"><h3>Radar de Editais Culturais</h3><p>Editais culturais abertos e verificados na fonte oficial.</p><span class="project-status">Público</span><a class="project-link" href="https://radar-editais-culturais.vercel.app/" target="_blank" rel="noopener">Abrir projeto →</a></article>
-      <article class="svc reveal"><h3>Cultura para Todos</h3><p>Guia do agente cultural de Jacarezinho com fontes oficiais.</p><span class="project-status">Público</span><a class="project-link" href="https://culturaparatodos.vercel.app" target="_blank" rel="noopener">Abrir projeto →</a></article>
-      <article class="svc reveal"><h3>SIGEC</h3><p>Sistema de gestão de editais culturais.</p><span class="project-status">Público</span><a class="project-link" href="https://sigec-jacarezinho.vercel.app" target="_blank" rel="noopener">Abrir projeto →</a></article>
-      <article class="svc reveal"><h3>Plano Cultura Jacarezinho</h3><p>Sistema em construção para gestão e acompanhamento do Plano Municipal de Cultura de Jacarezinho.</p><span class="project-status">Em construção</span><a class="project-link" href="plano-cultura.html">Conhecer o projeto →</a></article>
+      <article class="svc reveal project-card"><h3>Saúde Jacarezinho</h3><p>Remédio, PAP 24h, postos, fila e canais oficiais de saúde em uma página simples para celular.</p><span class="project-status">Público</span><a class="project-link" href="https://saudejacarezinho.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Saúde Jacarezinho">Abrir projeto →</a></article>
+      <article class="svc reveal project-card"><h3>Rolê Norte Pioneiro</h3><p>Agenda, utilidades e previsão para planejar o fim de semana em Jacarezinho e região.</p><span class="project-status">Público</span><a class="project-link" href="https://rolenortepioneiro.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Rolê Norte Pioneiro">Abrir projeto →</a></article>
+      <article class="svc reveal project-card"><h3>Ateliê de Portfólios</h3><p>Ferramenta para montar um portfólio profissional organizado em PDF.</p><span class="project-status">Público</span><a class="project-link" href="https://ateliedeportfolios.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Ateliê de Portfólios">Abrir projeto →</a></article>
+      <article class="svc reveal project-card"><h3>Vem Trampar</h3><p>Aplicativo de trabalhos pontuais por turno em Jacarezinho. O link abre a tela de login da demonstração privada; não é um produto público aberto.</p><span class="project-status">Acesso restrito</span><a class="project-link" href="https://vemtrampar.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Vem Trampar">Abrir entrada →</a></article>
+      <article class="svc reveal project-card"><h3>Calculita</h3><p>Projeto digital de acesso restrito, disponível somente para pessoas autorizadas.</p><span class="project-status">Acesso restrito</span><a class="project-link" href="https://calculita.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Calculita">Abrir entrada →</a></article>
+      <article class="svc reveal project-card"><h3>Radar de Editais Culturais</h3><p>Editais culturais abertos e verificados na fonte oficial.</p><span class="project-status">Público</span><a class="project-link" href="https://radar-editais-culturais.vercel.app/" target="_blank" rel="noopener" aria-label="Abrir Radar de Editais Culturais">Abrir projeto →</a></article>
+      <article class="svc reveal project-card"><h3>Cultura para Todos</h3><p>Guia do agente cultural de Jacarezinho com fontes oficiais.</p><span class="project-status">Público</span><a class="project-link" href="https://culturaparatodos.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Cultura para Todos">Abrir projeto →</a></article>
+      <article class="svc reveal project-card"><h3>SIGEC</h3><p>Sistema de gestão de editais culturais.</p><span class="project-status">Público</span><a class="project-link" href="https://sigec-jacarezinho.vercel.app" target="_blank" rel="noopener" aria-label="Abrir SIGEC">Abrir projeto →</a></article>
+      <article class="svc reveal project-card"><h3>Plano Cultura Jacarezinho</h3><p>Sistema em construção para gestão e acompanhamento do Plano Municipal de Cultura de Jacarezinho.</p><span class="project-status">Em construção</span><a class="project-link" href="plano-cultura.html" aria-label="Abrir Plano Cultura Jacarezinho">Conhecer o projeto →</a></article>
     </div>
   </div>
 </section>
